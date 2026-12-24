@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: soodhi
+  labels:
+    sudheer: goodboy
+    jntuk: university
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      sudheer: goodboy
+      jntuk: university
+  template:
+    metadata:
+      labels:
+        sudheer: goodboy
+        jntuk: university
+    spec:
+      containers:
+      - name: sundhar
+        container: nginx
