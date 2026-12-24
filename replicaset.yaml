@@ -20,4 +20,4 @@ spec:
     spec:
       containers:
       - name: replicapod
-        image: nginx
+        image: nginx:1.30.9-perl
