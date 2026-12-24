@@ -20,4 +20,5 @@ spec:
     spec:
       containers:
       - name: replicapod
-        image: nginx:1.30.9-perl
+        image: nginx:1.30.9-trixie-perl
+
