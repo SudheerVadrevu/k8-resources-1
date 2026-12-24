@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata: 
+  name: replicakiset
+  labels: # replica set 
+    sudheer: goodboy
+    vinnela: goodgirl
+spec:
+  # yeni replicas kavali that means yeni pods kavali
+  replicas: 3
+  selector:
+    matchLabels: # replicaset lo ye labels ichamo ave ikkada ivale
+      sudheer: goodboy
+      vineela: goodgirl
+  template: # Ikkada nunchi pod start avuthundhi. pod is nothing but subset of replica
+    metadata:
+      labels: # replica lo ichina variables ne ikkada ivali. extra ivachu. but selectors lo iche vi mandatory
+        sudheer: goodboy
+        vineela: goodgirl
+    spec:
+      containers:
+      - name: replicapod
+        image: nginx
