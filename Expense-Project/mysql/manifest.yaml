@@ -20,7 +20,7 @@ spec:
          project: expense
          type: expense
          tier: mysql
-  spec:
-    containers:
-    - name: mysql
-      image: sudheer1995/twomysql
+    spec:
+      containers:
+      - name: mysql
+        image: sudheer1995/twomysql
