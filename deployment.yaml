@@ -19,4 +19,4 @@ spec:
     spec:
       containers:
       - name: sundhar
-        image: nginx:1.30.9-trixie-perl
+        image: nginx
