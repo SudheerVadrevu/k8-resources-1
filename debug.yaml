@@ -6,4 +6,4 @@ metadata:
 spec:
   containers:
   - name: debugger
-    image: sudheer1995/firstdebug:9.5
+    image: sudheer1995/debug:4.5
