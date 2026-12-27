@@ -1,0 +1,9 @@
+kind: Pod
+apiVersion: v1
+metadata:
+  name: debug
+  namespace: expense-1
+spec:
+  containers:
+  - name: debugger
+    image: sudheer1995/firstdebug:9.5
