@@ -24,3 +24,18 @@ spec:
       containers:
       - name: mysql
         image: sudheer1995/twomysql
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+  namespace: expense-1
+spec:
+  selector:
+    project: expense
+    type: expense
+    tier: mysql
+  ports:
+    - protocol: TCP
+      port: 3306 
+      targetPort: 3306
