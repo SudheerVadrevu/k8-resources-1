@@ -4,3 +4,6 @@ metadata:
   name: second-dynamic
 provisioner: ebs.csi.aws.com
 volumeBindingMode: WaitForFirstConsumer
+
+# this is an adminstrator task. 
+#Admin will create this storage class and give it to us we can use whereever we want
